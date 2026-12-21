@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "version": "4.0.0",
+    "verified_date": "2026-12-21",
+    "sources": [
+      {
+        "name": "Nature Portfolio Final Submission Guidelines (89 mm single / 183 mm double, max height 247 mm)",
+        "url": "https://www.nature.com/nature/for-authors/final-submission"
+      },
+      {
+        "name": "Science AAAS Instructions for Preparing an Initial Manuscript (55 mm single / 121 mm double)",
+        "url": "https://www.science.org/content/page/instructions-preparing-initial-manuscript"
+      },
+      {
+        "name": "Cell Press Digital Image Guidelines (85 mm single / 174 mm double)",
+        "url": "https://www.cell.com/figureguidelines"
+      },
+      {
+        "name": "IEEE Author Center Graphics Guidelines (3.5 in = 88.9 mm single / 7.16 in = 181.9 mm double)",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/"
+      },
+      {
+        "name": "ACS Publications Artwork Guidelines (3.25 in = 82.5 mm single / 7.0 in = 177.8 mm double)",
+        "url": "https://publish.acs.org/publish/author_guidelines"
+      },
+      {
+        "name": "Okabe & Ito (2008) Color Universal Design (CUD)",
+        "url": "https://jfly.uni-koeln.de/color/"
+      }
+    ]
+  },
+  "journals": {
+    "nature_single": {
+      "label": "Nature (Single Column)",
+      "width_mm": 89.0,
+      "default_height_mm": 68.0,
+      "max_height_mm": 247.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.0,
+      "label_pt": 8.0,
+      "legend_pt": 7.0,
+      "title_pt": 8.5,
+      "panel_pt": 9.5,
+      "spine_lw": 0.75,
+      "data_lw": 1.1,
+      "dpi": 600
+    },
+    "nature_double": {
+      "label": "Nature (Double Column)",
+      "width_mm": 183.0,
+      "default_height_mm": 90.0,
+      "max_height_mm": 247.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.5,
+      "label_pt": 8.5,
+      "legend_pt": 7.5,
+      "title_pt": 9.0,
+      "panel_pt": 10.0,
+      "spine_lw": 0.8,
+      "data_lw": 1.25,
+      "dpi": 600
+    },
+    "science_single": {
+      "label": "Science (Single Column)",
+      "width_mm": 55.0,
+      "default_height_mm": 50.0,
+      "max_height_mm": 220.0,
+      "font_family": [
+        "Helvetica",
+        "Arial",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 6.5,
+      "label_pt": 7.5,
+      "legend_pt": 6.5,
+      "title_pt": 8.0,
+      "panel_pt": 9.0,
+      "spine_lw": 0.65,
+      "data_lw": 1.0,
+      "dpi": 600
+    },
+    "science_double": {
+      "label": "Science (Double Column)",
+      "width_mm": 121.0,
+      "default_height_mm": 78.0,
+      "max_height_mm": 220.0,
+      "font_family": [
+        "Helvetica",
+        "Arial",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.5,
+      "label_pt": 8.5,
+      "legend_pt": 7.5,
+      "title_pt": 9.0,
+      "panel_pt": 10.0,
+      "spine_lw": 0.75,
+      "data_lw": 1.2,
+      "dpi": 600
+    },
+    "cell_single": {
+      "label": "Cell (Single Column)",
+      "width_mm": 85.0,
+      "default_height_mm": 66.0,
+      "max_height_mm": 230.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.0,
+      "label_pt": 8.0,
+      "legend_pt": 7.0,
+      "title_pt": 8.5,
+      "panel_pt": 9.5,
+      "spine_lw": 0.75,
+      "data_lw": 1.1,
+      "dpi": 600
+    },
+    "ieee_single": {
+      "label": "IEEE (Single Column)",
+      "width_mm": 88.9,
+      "default_height_mm": 66.0,
+      "max_height_mm": 235.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.5,
+      "label_pt": 8.5,
+      "legend_pt": 7.5,
+      "title_pt": 9.0,
+      "panel_pt": 9.5,
+      "spine_lw": 0.75,
+      "data_lw": 1.2,
+      "dpi": 600
+    },
+    "ieee_double": {
+      "label": "IEEE (Double Column)",
+      "width_mm": 181.9,
+      "default_height_mm": 88.0,
+      "max_height_mm": 235.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 8.0,
+      "label_pt": 9.0,
+      "legend_pt": 8.0,
+      "title_pt": 9.5,
+      "panel_pt": 10.0,
+      "spine_lw": 0.85,
+      "data_lw": 1.3,
+      "dpi": 600
+    },
+    "acs_single": {
+      "label": "ACS (Single Column)",
+      "width_mm": 82.5,
+      "default_height_mm": 65.0,
+      "max_height_mm": 240.0,
+      "font_family": [
+        "Arial",
+        "Helvetica",
+        "DejaVu Sans"
+      ],
+      "tick_pt": 7.0,
+      "label_pt": 8.0,
+      "legend_pt": 7.0,
+      "title_pt": 8.5,
+      "panel_pt": 9.5,
+      "spine_lw": 0.75,
+      "data_lw": 1.1,
+      "dpi": 600
+    }
+  },
+  "palettes": {
+    "okabe_ito": [
+      "#0072B2",
+      "#E69F00",
+      "#009E73",
+      "#CC79A7",
+      "#56B4E9",
+      "#D55E00",
+      "#F0E442",
+      "#4D4D4D"
+    ],
+    "tol_muted": [
+      "#332288",
+      "#88CCEE",
+      "#44AA99",
+      "#117733",
+      "#999933",
+      "#DDCC77",
+      "#CC6677",
+      "#882255"
+    ],
+    "npg_clean": [
+      "#3C5488",
+      "#E64B35",
+      "#00A087",
+      "#4DBBD5",
+      "#F39B7F",
+      "#8491B4",
+      "#91D1C2",
+      "#7E6148"
+    ]
+  }
+}

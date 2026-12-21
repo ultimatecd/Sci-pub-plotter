@@ -1,0 +1,188 @@
+{
+  "schema_version": "4.0.0",
+  "mode": "group",
+  "data_fingerprint": "f4d4975b3f4d1de4",
+  "group_col": "Treatment",
+  "value_col": "Strength_MPa",
+  "test_method": "welch",
+  "alpha": 0.05,
+  "diag_alpha": 0.05,
+  "control": "Control",
+  "groups": [
+    "Control",
+    "Annealed",
+    "Doped_2%",
+    "Composite"
+  ],
+  "group_stats": {
+    "Control": {
+      "n": 14,
+      "mean": 42.462857142857146,
+      "sd": 3.2579616765263344,
+      "sem": 0.8707268837715124,
+      "median": 42.185,
+      "q1": 41.2975,
+      "q3": 44.44,
+      "iqr": 3.1424999999999983,
+      "zero_variance": false,
+      "shapiro_stat": 0.9415268156614072,
+      "shapiro_p": 0.4382386976727384,
+      "is_normal_diagnostic": true,
+      "outliers": [
+        34.54
+      ]
+    },
+    "Annealed": {
+      "n": 14,
+      "mean": 48.14857142857143,
+      "sd": 3.844780392133764,
+      "sem": 1.027560782482208,
+      "median": 47.17,
+      "q1": 45.7325,
+      "q3": 50.585,
+      "iqr": 4.852499999999999,
+      "zero_variance": false,
+      "shapiro_stat": 0.9640022671145679,
+      "shapiro_p": 0.7880324697360959,
+      "is_normal_diagnostic": true,
+      "outliers": []
+    },
+    "Doped_2%": {
+      "n": 14,
+      "mean": 54.44571428571428,
+      "sd": 7.152868939518888,
+      "sem": 1.911684636012624,
+      "median": 52.75,
+      "q1": 50.442499999999995,
+      "q3": 53.7525,
+      "iqr": 3.3100000000000023,
+      "zero_variance": false,
+      "shapiro_stat": 0.6737505202839836,
+      "shapiro_p": 0.00020017912352095706,
+      "is_normal_diagnostic": false,
+      "outliers": [
+        69.4,
+        72.1
+      ]
+    },
+    "Composite": {
+      "n": 14,
+      "mean": 69.095,
+      "sd": 6.172368638973583,
+      "sem": 1.6496349079933805,
+      "median": 68.91,
+      "q1": 63.1875,
+      "q3": 72.75999999999999,
+      "iqr": 9.572499999999991,
+      "zero_variance": false,
+      "shapiro_stat": 0.9412538871463769,
+      "shapiro_p": 0.43462782415662826,
+      "is_normal_diagnostic": true,
+      "outliers": []
+    }
+  },
+  "diagnostics": {
+    "levene_global": {
+      "stat": 1.2095536261309219,
+      "p_value": 0.31549338870719945,
+      "equal_var_diagnostic": true
+    },
+    "non_normal_groups": [
+      "Doped_2%"
+    ],
+    "note": "Shapiro-Wilk and Levene are reported as descriptive diagnostics only; they do not conditionally switch the inferential test."
+  },
+  "pairwise": [
+    {
+      "group1": "Control",
+      "group2": "Annealed",
+      "method": "Welch t-test",
+      "status": "OK",
+      "stat": -4.221442015211021,
+      "p_raw": 0.0002740330297665581,
+      "diff_metric": "mean_diff",
+      "diff_value": 5.685714285714283,
+      "diff_ci95": [
+        2.913558994382453,
+        8.457869577046115
+      ],
+      "effect_size_name": "Hedges_g",
+      "effect_size": 1.549082627784702,
+      "effect_size_ci95": [
+        0.9420835799746883,
+        2.412210009601081
+      ],
+      "note": "Consistent Welch t-test across all pairs",
+      "p_adj": 0.0002740330297665581,
+      "stars": "***"
+    },
+    {
+      "group1": "Control",
+      "group2": "Doped_2%",
+      "method": "Welch t-test",
+      "status": "OK",
+      "stat": -5.7043742461599125,
+      "p_raw": 2.0027422814546175e-05,
+      "diff_metric": "mean_diff",
+      "diff_value": 11.982857142857135,
+      "diff_ci95": [
+        7.572549913026541,
+        16.39316437268773
+      ],
+      "effect_size_name": "Hedges_g",
+      "effect_size": 2.0932532095118828,
+      "effect_size_ci95": [
+        1.7686046861631328,
+        4.220567489196056
+      ],
+      "note": "Consistent Welch t-test across all pairs",
+      "p_adj": 4.005484562909235e-05,
+      "stars": "***"
+    },
+    {
+      "group1": "Control",
+      "group2": "Composite",
+      "method": "Welch t-test",
+      "status": "OK",
+      "stat": -14.277433563918896,
+      "p_raw": 7.398006693410944e-12,
+      "diff_metric": "mean_diff",
+      "diff_value": 26.632142857142853,
+      "diff_ci95": [
+        22.73761040432985,
+        30.526675309955856
+      ],
+      "effect_size_name": "Hedges_g",
+      "effect_size": 5.239187041661027,
+      "effect_size_ci95": [
+        4.403642699574061,
+        7.229498901446434
+      ],
+      "note": "Consistent Welch t-test across all pairs",
+      "p_adj": 2.2194020080232833e-11,
+      "stars": "***"
+    }
+  ],
+  "multiple_testing_correction": "Holm-Bonferroni",
+  "ci_method": "mean difference: Welch-Satterthwaite analytic 95% CI; effect size: 95% percentile bootstrap (1,500 resamples)",
+  "degenerate_flags": [],
+  "warnings": [
+    "Group 'Control' contains 1 IQR outlier(s) ([34.54]). Kept intact without silent removal; review experimental logs manually.",
+    "Group 'Doped_2%' contains 2 IQR outlier(s) ([69.4, 72.1]). Kept intact without silent removal; review experimental logs manually.",
+    "Diagnostic note: Shapiro-Wilk suggests non-normality in Doped_2% (diag_alpha=0.05). Welch's t-test was applied consistently across all pairs; consider a sensitivity check with --test mwu or --test permutation."
+  ],
+  "legend_template": "Box plots indicate median and interquartile range (IQR), whiskers extend to 1.5x IQR, black diamonds denote group means, and dots represent individual replicates (n = 14 per group). Pairwise comparisons against Control were evaluated with two-sided Welch's t-test followed by Holm-Bonferroni multiple-testing correction (*p < 0.05, **p < 0.01, ***p < 0.001; exact adjusted p-values: Control vs Annealed (p = 2.74e-04, Hedges_g = 1.55); Control vs Doped_2% (p = 4.01e-05, Hedges_g = 2.09); Control vs Composite (p = 2.22e-11, Hedges_g = 5.24)).",
+  "methods_template": "Group comparisons of Strength_MPa across Treatment (n = 14 per group) were performed using two-sided Welch's t-test with Holm-Bonferroni correction (family-wise alpha = 0.05). Mean differences are reported with Welch-Satterthwaite 95% CIs; effect sizes with 95% percentile bootstrap CIs (1,500 resamples). Distributional diagnostics (Shapiro-Wilk and Levene tests) and IQR outlier checks were logged without silent exclusion.",
+  "figure_meta": {
+    "journal_label": "Nature (Single Column)",
+    "target_png": "after_nature_pub.png",
+    "target_pdf": "after_nature_pub.pdf",
+    "target_svg": "after_nature_pub.svg",
+    "color_map": {
+      "Control": "#0072B2",
+      "Annealed": "#E69F00",
+      "Doped_2%": "#009E73",
+      "Composite": "#CC79A7"
+    }
+  }
+}

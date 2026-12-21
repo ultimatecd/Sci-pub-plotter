@@ -1,0 +1,45 @@
+{
+  "schema_version": "4.0.0",
+  "mode": "trend",
+  "data_fingerprint": "c9cc398dda74b52d",
+  "x_col": "Cycle",
+  "group_col": "Method",
+  "value_col": "Retention_Pct",
+  "err_type": "SD",
+  "groups": [
+    "Baseline",
+    "Surface_Coated",
+    "Composite_Opt"
+  ],
+  "series_summary": {
+    "Baseline": {
+      "n_points": 7,
+      "min_replicates_per_point": 5,
+      "max_replicates_per_point": 5
+    },
+    "Surface_Coated": {
+      "n_points": 7,
+      "min_replicates_per_point": 5,
+      "max_replicates_per_point": 5
+    },
+    "Composite_Opt": {
+      "n_points": 7,
+      "min_replicates_per_point": 5,
+      "max_replicates_per_point": 5
+    }
+  },
+  "degenerate_flags": [],
+  "warnings": [],
+  "legend_template": "Lines and shaded bands show mean +/- SD of Capacity retention (%) versus Cycle number across Baseline (n = 5–5 per point), Surface_Coated (n = 5–5 per point), Composite_Opt (n = 5–5 per point).",
+  "figure_meta": {
+    "journal_label": "IEEE (Single Column)",
+    "target_png": "after_trend_pub.png",
+    "target_pdf": "after_trend_pub.pdf",
+    "target_svg": "after_trend_pub.svg",
+    "color_map": {
+      "Baseline": "#0072B2",
+      "Surface_Coated": "#E69F00",
+      "Composite_Opt": "#009E73"
+    }
+  }
+}
